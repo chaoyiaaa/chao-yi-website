@@ -521,6 +521,7 @@ p + p { margin-top: var(--space-3); }
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   grid-auto-rows: 260px;
+  grid-auto-flow: dense;
   gap: var(--space-3);
 }
 .gallery-item {
@@ -533,6 +534,7 @@ p + p { margin-top: var(--space-3); }
   display: block;
 }
 .gallery-item-tall { grid-row: span 2; }
+.gallery-item-right { grid-column: 3; }
 .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--dur-med) var(--ease-out); }
 .gallery-img-top { object-position: 50% 15%; }
 button.gallery-item { cursor: zoom-in; }
@@ -727,7 +729,7 @@ button.gallery-item:hover::after { opacity: 1; }
   .about-lead { order: 2; }
   .about-media { order: 3; }
   .about-extra { order: 4; }
-  .about-media img { height: 380px; }
+  .about-media img { height: 380px; object-position: 50% 88%; }
 
   /* Let the dragon watermark scale up much larger on mobile/tablet —
      sized relative to viewport height so it reads as a bold graphic
@@ -789,6 +791,7 @@ button.gallery-item:hover::after { opacity: 1; }
   .sponsors-row { grid-template-columns: repeat(2, 1fr); }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; }
   .gallery-item-tall { grid-row: span 2; }
+  .gallery-item-right { grid-column: auto; }
   .section { padding: var(--space-5) 0; }
   .section-head { flex-direction: column; align-items: flex-start; gap: 0; }
 }
